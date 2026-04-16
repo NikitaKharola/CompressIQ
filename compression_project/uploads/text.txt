@@ -1,0 +1,287 @@
+In healthcare, AI is being used for early disease detection, personalized treatment plans, and drug discovery. Algorithms analyze medical images to identify patterns that may not be visible to the human eye. This leads to faster and more accurate diagnoses, ultimately saving lives.
+
+In the field of transportation, autonomous vehicles are becoming increasingly common. These vehicles rely on sensors, cameras, and AI algorithms to navigate roads safely. Self-driving cars have the potential to reduce accidents, improve traffic flow, and provide mobility solutions for people who cannot drive.
+
+Natural Language Processing (NLP) is another important area of AI. It enables machines to understand and generate human language. Applications include chatbots, language translation, sentiment analysis, and voice assistants. NLP systems are widely used in customer service to provide instant support and improve user experience.
+
+AI is also revolutionizing education. Intelligent tutoring systems adapt to individual learning styles and provide personalized feedback. This helps students learn more effectively and at their own pace. Additionally, AI-powered tools assist teachers in grading assignments and identifying areas where students need improvement.
+
+Despite its benefits, AI also raises ethical concerns. Issues such as data privacy, bias in algorithms, and job displacement need to be addressed. It is important to develop AI systems responsibly to ensure they benefit society as a whole.
+
+ 
+
+
+Project Title
+
+
+
+Student/Team Information
+ 
+ 
+
+ 
+Team member2
+ 
+Tyagi, Dhruv:24021641, dhruvtyagii29@gmail.com
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Team member 3
+ 
+Kumari,Shagun:23012356, shmehta109@gmail.com
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Team member 4
+ 
+Kharola,Nikita:23022390, kharolaanikitaa20741@gmail.com
+ 
+
+
+
+
+
+
+Project Abstract
+
+
+Updated Project Approach and Architecture
+
+
+ 
+for i in range(0, img.shape[0], 8):
+for j in range(0, img.shape[1], 8):
+block = img[i:i+8, j:j+8]
+dct_block = cv2.dct(np.float32(block)) dct_blocks.append(dct_block)
+return dct_blocks
+Web Application (app.py)
+•	Developed using Flask.
+•	Routes handle .txt, .jpg, and .mp4 files based on MIME types.
+•	Upload, compression, and file serving are handled securely.
+Libraries Used:
+•	NumPy, OpenCV, pickle, Flask, os
+This architecture promotes easy integration and testing, with clear separation between logic and UI.
+Source code:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Huffman.py
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+app.py
+ 
+Tasks Completed
+ 
+
+Task Completed	Team Member
+1.	Huffman Compression Module
+2.	DCT Compression for Media
+3.	Ffmpeg + DCT Compression for video
+4.	Flask Web App + Integration
+5.	Testing and Validation	Shivam Aggarwal Nikita Kharola Dhruv Tyagi Dhruv Tyagi Sagun Kumari
+ 
+
+Challenges/Roadblocks
+
+
+Future Scope
+
+Task Pending	Team Member (to complete the task)
+1.	Provide users the option to receive either a .huff file or a directly compressed .txt file.
+2.	Implement video frame extraction and DCT application without using FFmpeg, relying solely on OpenCV and NumPy.
+3.	Integrate Docker for cross-platform deployment and conduct performance evaluations to fine-tune the application.
+4.	Upgrade the front-end interface to include features like drag-and-drop upload, visual compression feedback, and improved aesthetics.	Nikita kharola
+
+
+Dhruv Tyagi
+
+
+Shivam Aggarwal Sagun Kumari
+
+
+
+
+Project Outcome/Deliverables
+ 
+ 
+ 
+
+Progress Overview
+
+
+
+Codebase Information
+
+ 
+
+Testing and Validation Status
+
+Test Type	Status (Pass/Fail)	Notes
+1.	Huffman’s Compression
+
+
+
+2.	Huffman’s Decompression
+
+
+
+3.	Manual DCT Image Compression
+
+
+4.	Ffmpeg+DCT Integration
+
+
+
+
+5.	Manual DCT integration to video	Pass
+
+
+
+Pass
+
+
+
+Pass
+
+
+
+Pass
+
+
+
+
+Fail	Compression of text using huffman is perfoming easily and giving us .huff file i.e in bytecode form.
+
+DeCompression of .huff file to .txt is being performed easily and giving us
+.txt file after decompression.
+
+Input image is compressing with the help of DCT in RGB format only.
+
+
+Images are extracted from video using ffmpeg along with its properties and then DCT is being applied to it.
+
+Currently we are not accomplishing to extract image from video without using ffmpeg . But will be surely done by last.
+
+
+Deliverables Progress
+

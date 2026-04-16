@@ -1,0 +1,7 @@
+flask-webpage intergration
+pickle-binarycode(huffman)-.txt
+numpy-array operation on DCT,IDCT
+open-cv2-image read,write,save
+ffmpeg-video analysis,modification,extracting img form video
+OS-file create,delete,look
+collection-store matric of dct image

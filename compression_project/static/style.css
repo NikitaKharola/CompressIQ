@@ -1,0 +1,111 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f6f7f9;
+    color: #333;
+}
+
+header {
+    background: #dd1b16;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+.logo span {
+    color: #ffe600;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+    box-shadow: inset 0 -1px 0 #e0e0e0;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.tools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tool {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.tool h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #dd1b16;
+}
+
+.tool form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tool input[type="file"],
+.tool select,
+.tool button {
+    width: 100%;
+    max-width: 200px;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.tool button {
+    background: #dd1b16;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.tool button:hover {
+    background: #b71713;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #202124;
+    color: #bbb;
+    font-size: 0.85rem;
+}
+.success {
+    color: #28a745;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
